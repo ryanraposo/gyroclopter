@@ -11,7 +11,9 @@ The output is `dist/Gyroclopter-<version>.pkg`. Open the package, follow the nat
 
 The [macOS package workflow](.github/workflows/macos-package.yml) creates an unsigned review installer. `bash scripts/verify-macos-pkg.sh` expands the actual PKG and checks the install location, both executable architectures, the bundled application archive and helper self-test. It does not establish physical input or Gatekeeper acceptance.
 
-For public distribution, sign the app with Developer ID Application and the installer with Developer ID Installer (`CSC_LINK` / `CSC_KEY_PASSWORD` and `CSC_INSTALLER_LINK` / `CSC_INSTALLER_KEY_PASSWORD`), notarize the final PKG and staple its ticket. Verify with `pkgutil --check-signature`, `xcrun stapler validate` and `spctl -a -vv -t install` before publishing. Do not publish unsigned CI review installers as production releases.
+The v0.7.0 public installer is an unsigned, unnotarized universal PKG. The release workflow verifies its payload and ships its SHA-256 digest.
+
+For signed public distribution, sign the app with Developer ID Application and the installer with Developer ID Installer (`CSC_LINK` / `CSC_KEY_PASSWORD` and `CSC_INSTALLER_LINK` / `CSC_INSTALLER_KEY_PASSWORD`), notarize the final PKG and staple its ticket. Verify with `pkgutil --check-signature`, `xcrun stapler validate` and `spctl -a -vv -t install` before publishing.
 
 ## Pairing and Accessibility
 

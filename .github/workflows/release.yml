@@ -115,12 +115,13 @@ jobs:
           overwrite: true
 
   macos:
-    name: Signed macOS package
+    name: Universal macOS package
     if: github.ref_type == 'tag'
     needs: validate
     uses: ./.github/workflows/macos-package.yml
     with:
-      signed: true
+      # v0.7.0 is the explicitly unsigned public desktop release.
+      signed: ${{ github.ref_name != 'v0.7.0' }}
     secrets:
       CSC_LINK: ${{ secrets.CSC_LINK }}
       CSC_KEY_PASSWORD: ${{ secrets.CSC_KEY_PASSWORD }}

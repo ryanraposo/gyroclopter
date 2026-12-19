@@ -40,7 +40,7 @@ For Codex or Hermes, include this instruction in the task.
 
 ## Tag and publish
 
-Set the macOS signing secrets below before pushing the first tag. Once the release PR is merged, tag its merge commit on `main`. In this example `main` still points to that merge commit.
+For signed releases, set the macOS signing secrets below before pushing the tag. Version 0.7.0 builds an unsigned, unnotarized universal PKG from the release tag and labels it as such in the release notes. Once the release PR is merged, tag its merge commit on `main`. In this example `main` still points to that merge commit.
 
 ```bash
 git switch main
@@ -50,9 +50,9 @@ git tag -a v0.7.0 -m "Release v0.7.0"
 git push origin refs/tags/v0.7.0
 ```
 
-GitHub Actions checks that the tag matches the package version and points to a commit on `main`. It verifies the Windows NSIS `.exe`, Linux amd64 `.deb`, and signed, notarized universal macOS `.pkg`. When all three pass, it creates or refreshes one draft on the [Releases page](https://github.com/ryanraposo/gyroclopter/releases), using the tagged changelog entry and attaching the installers and `SHA256SUMS.txt`.
+GitHub Actions checks that the tag matches the package version and points to a commit on `main`. It verifies the Windows NSIS `.exe`, Linux amd64 `.deb`, and the universal macOS `.pkg` payload. For signed releases it also validates the signatures and stapled notarization ticket. When all three pass, it creates or refreshes one draft on the [Releases page](https://github.com/ryanraposo/gyroclopter/releases), using the tagged changelog entry and attaching the installers and `SHA256SUMS.txt`.
 
-Review the notes and the three downloads, then choose **Publish release** in GitHub or run `gh release edit v0.7.0 --draft=false` after the workflow succeeds. Microsoft Store submission runs through the [Windows Store workflow](WINDOWS-STORE.md). GitHub downloads use the NSIS installer for Windows.
+Review the notes and the three downloads, then choose **Publish release** in GitHub or run `gh release edit v0.7.0 --draft=false` after the workflow succeeds. GitHub downloads use the NSIS installer for Windows.
 
 ### macOS signing setup
 
