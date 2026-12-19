@@ -46,6 +46,7 @@ resources/
 build/icon.ico
 build/icons/
 build/appx/
+build/windows-store/
 handoff/
 out/
 .next/
@@ -77,3 +78,6 @@ Thumbs.db
 # Hermes Agent (Local Configuration)
 # ==========================================
 .hermes/
+build/icon.icns
+build/icon.iconset/
+build/macos/

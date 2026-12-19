@@ -1,3 +1,26 @@
+# Changelog
+
+## [Unreleased]
+
+## [0.7.0](https://github.com/ryanraposo/gyroclopter/compare/v0.6.0...v0.7.0) (2026-12-19)
+
+Gyroclopter turns your phone into a motion-controlled mouse for macOS, Windows, and Linux. Connect both devices to the same private network, open Gyroclopter on the desktop, and scan its pairing QR code.
+
+### What's new
+
+- **macOS:** Native pointer movement, clicks, dragging, and scrolling on Apple silicon and Intel. Grant Gyroclopter Accessibility access after installing.
+- **Desktop:** A shared illustrated window with input status and native Quit. Quitting also stops the pairing server.
+
+### Downloads
+
+| Platform | Installer |
+| --- | --- |
+| macOS · Apple silicon and Intel | [`Gyroclopter-0.7.0.pkg`](https://github.com/ryanraposo/gyroclopter/releases/download/v0.7.0/Gyroclopter-0.7.0.pkg) · unsigned, unnotarized |
+| Windows | [`gyroclopter-0.7.0.exe`](https://github.com/ryanraposo/gyroclopter/releases/download/v0.7.0/gyroclopter-0.7.0.exe) · standalone NSIS installer |
+| Linux · Debian/Ubuntu amd64 | [`gyroclopter-0.7.0.deb`](https://github.com/ryanraposo/gyroclopter/releases/download/v0.7.0/gyroclopter-0.7.0.deb) |
+
+[SHA-256 checksums](https://github.com/ryanraposo/gyroclopter/releases/download/v0.7.0/SHA256SUMS.txt) · [macOS setup and Accessibility](https://github.com/ryanraposo/gyroclopter/blob/v0.7.0/MACOS.md)
+
 # [0.6.0](https://github.com/ryanraposo/gyroclopter/compare/v0.5.0...v0.6.0) (2026-11-01)
 
 
