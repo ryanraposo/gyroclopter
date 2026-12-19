@@ -2,6 +2,7 @@ name: Windows Store package
 
 on:
   pull_request:
+    branches-ignore: [main]
     paths:
       - .github/workflows/windows-store.yml
       - electron-builder.store.js

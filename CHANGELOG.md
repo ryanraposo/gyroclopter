@@ -2,15 +2,23 @@
 
 ## [Unreleased]
 
+## [0.7.0](https://github.com/ryanraposo/gyroclopter/compare/v0.6.0...v0.7.0) (2026-12-19)
+
 ### Added
 
-- Added macOS pointer control through Accessibility and a single universal installer for Intel and Apple silicon Macs.
-- Added a Windows Store package candidate with an in-package native pointer helper.
-- Added experimental ChromeOS Linux host and Web Pilot modes. Web Pilot controls its own browser surface.
+- **macOS:** Control the pointer with your phone, including dragging, right-clicking, and scrolling. One universal PKG supports Apple silicon and Intel Macs. Grant Accessibility access after installation, then scan the QR code on the same private Wi-Fi.
+- **Experimental:** The ChromeOS Linux host and Web Pilot are available for evaluation. Web Pilot controls its own browser surface, not the ChromeOS desktop.
 
 ### Changed
 
-- Unified the desktop window, input status, and native Quit behavior across the desktop editions.
+- The desktop editions share the same illustrated window and input status. Native Quit closes the app and stops the pairing server.
+
+### Downloads
+
+- Windows: standalone NSIS `.exe`.
+- Linux: Debian `.deb` for amd64.
+- macOS: universal `.pkg`. See the [macOS setup guide](https://github.com/ryanraposo/gyroclopter/blob/v0.7.0/MACOS.md).
+- `SHA256SUMS.txt` covers all three installers.
 
 # [0.6.0](https://github.com/ryanraposo/gyroclopter/compare/v0.5.0...v0.6.0) (2026-11-01)
 
